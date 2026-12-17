@@ -5,6 +5,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=39FF88&center=true&vCenter=true&width=600&lines=Software+Engineering+Undergraduate;Full-Stack+Developer;Building+things+for+the+web+%26+mobile;Exploring+AI-powered+software" alt="Typing SVG"/>
 
+<br />
+
 <a href="https://linkedin.com/in/chaaanuwu">
   <img src="https://img.shields.io/badge/LinkedIn-39FF88?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn"/>
 </a>

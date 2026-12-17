@@ -1,262 +1,178 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:080D1B,45:142B50,100:2563EB&text=Chanuka%20Senevirathne&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=SOFTWARE%20ENGINEERING%20%20%E2%80%A2%20%20FULL-STACK%20DEVELOPMENT&descSize=14&descColor=B9CBE8&descAlignY=62&animation=fadeIn" width="100%" alt="Chanuka Senevirathne" />
+<img src="./assets/hero.svg" width="100%" alt="Hero banner"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=39FF88&center=true&vCenter=true&width=600&lines=Software+Engineering+Undergraduate;Full-Stack+Developer;Building+things+for+the+web+%26+mobile;Exploring+AI-powered+software" alt="Typing SVG"/>
+
+<a href="https://linkedin.com/in/chaaanuwu">
+  <img src="https://img.shields.io/badge/LinkedIn-39FF88?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn"/>
+</a>
+<a href="https://chanukasenevirathne.me">
+  <img src="https://img.shields.io/badge/Portfolio-39FF88?style=for-the-badge&logo=firefox&logoColor=black" alt="Portfolio"/>
+</a>
+<a href="mailto:gkchanuwa@gmail.com">
+  <img src="https://img.shields.io/badge/Email-39FF88?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"/>
+</a>
 
 <br/>
 
-<a href="https://github.com/chaaanuwu"><img src="https://img.shields.io/badge/GITHUB-111827?style=flat-square&logo=github&logoColor=white" /></a>
-&nbsp;
-<a href="https://linkedin.com/in/chaaanuwu"><img src="https://img.shields.io/badge/LINKEDIN-111827?style=flat-square&logo=linkedin&logoColor=60A5FA" /></a>
-&nbsp;
-<a href="https://chanukasenevirathne.me"><img src="https://img.shields.io/badge/PORTFOLIO-111827?style=flat-square&logo=vercel&logoColor=white" /></a>
-&nbsp;
-<a href="mailto:gkchanuwa@gmail.com"><img src="https://img.shields.io/badge/CONTACT-111827?style=flat-square&logo=gmail&logoColor=FCA5A5" /></a>
-
-<br/><br/>
-
-<strong>BASED IN SRI LANKA &nbsp; / &nbsp; OPEN UNIVERSITY OF SRI LANKA</strong>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-## Not just writing code.
-
-</div>
-
-I'm a Software Engineering undergraduate interested in turning ideas into complete, working products.
-
-I enjoy working across the stack — building interfaces, connecting APIs, designing data models, and understanding the engineering decisions behind an application.
-
-My current focus is **full-stack development**, particularly the JavaScript and TypeScript ecosystem. I'm also exploring mobile development with Flutter.
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=45&text=CURRENT%20INTERESTS&fontSize=16&fontColor=BFDBFE&color=0B1730" width="100%" />
-
-<br/><br/>
-
-**01 — WEB**
-
-JavaScript · React · Next.js · TypeScript
-
-<br/>
-
-**02 — BACKEND**
-
-APIs · Architecture
-
-<br/>
-
-**03 — MOBILE**
-
-Flutter · Dart
-
-<br/>
-
-**04 — EXPLORING**
-
-AI · Automation
+<img src="./assets/mission-control.svg" width="100%" alt="Mission control"/>
 
 </div>
 
 ---
 
+### `01 / WHOAMI`
 <div align="center">
 
-## THE TOOLKIT
+```text
+┌─[ PROFILE.SYS ]──────────────────────────────┐
+│                                              │
+│  IDENTITY                                    │
+│  ├─ Name       : Chanuka Senevirathne        │
+│  └─ Education  : Software Engineering        │
+│                  Open University of Sri Lanka│
+│                                              │
+│  CURRENTLY EXPLORING                         │
+│  ├─ Full-stack development                   │
+│  ├─ Flutter & mobile development             │
+│  └─ AI-powered software                      │
+│                                              │
+│  MISSION                                     │
+│  Building practical software, exploring      │
+│  new technologies, and turning ideas         │
+│  into working products.                      │
+│                                              │
+└──────────────────────────────────────────────┘
+```
 
-Technologies I've worked with and continue to develop through projects.
+<hr/>
 
-<br/><br/>
+### `02 / TECH STACK`
 
-**01 / LANGUAGES**
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,dart,html,css" />
+**LANGUAGES**
 
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=js,ts,dart,python,html,css&theme=dark" />
 
-**02 / FRONTEND & MOBILE**
+<br />
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,flutter" />
+**FRONTEND & MOBILE**
 
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,flutter&theme=dark" />
 
-**03 / BACKEND & DATABASES**
+<br />
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,firebase" />
+**BACKEND & DATABASES**
 
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,firebase&theme=dark" />
 
-**04 / TOOLS**
+<br />
 
-<img src="https://skillicons.dev/icons?i=git,github,postman,figma,vercel" />
+**TOOLS**
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,figma,vscode&theme=dark" />
 
 </div>
 
----
+<hr/>
+
+### `03 / SELECTED PROJECTS`
 
 <div align="center">
-
-<sub>SELECTED WORK &nbsp; / &nbsp; 001</sub>
-
-# 🎬 PLOTLINE
-
-### Movies are better when they're shared.
-
-*A movie discovery and social review platform.*
-
-</div>
-
-<div align="center">
-
-Discover films, write reviews, rate movies, manage watchlists and viewing histories, and build a profile around your taste in cinema.
-
-<br/><br/>
-
-**01 / WEB APPLICATION**
-
-`React` `Vite` `Tailwind CSS` `Node.js` `Express` `MongoDB`
 
 <a href="https://github.com/chaaanuwu/plotline">
-<img src="https://img.shields.io/badge/VIEW%20WEB%20REPOSITORY-2563EB?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="./assets/plotline-web.svg" width="100%" alt="PlotLine Web"/>
+</a>
+
+**PLOTLINE — WEB**
+
+A movie social platform for discovering films, sharing reviews, rating movies, and managing watchlists.
+
+`React` · `Node.js` · `Express` · `MongoDB`
+
+<a href="https://github.com/chaaanuwu/plotline">
+  <img src="https://img.shields.io/badge/VIEW_REPOSITORY-39FF88?style=flat-square&logo=github&logoColor=black" alt="View repository"/>
 </a>
 
 <br/><br/>
-
-**02 / MOBILE APPLICATION**
-
-`Flutter` `Dart` `BLoC` `Dio`
 
 <a href="https://github.com/chaaanuwu/plotline-mobile">
-<img src="https://img.shields.io/badge/VIEW%20MOBILE%20REPOSITORY-6366F1?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="./assets/plotline-mobile.svg" width="100%" alt="PlotLine Mobile"/>
 </a>
 
-<br/><br/>
+**PLOTLINE — MOBILE**
 
-**SHARED INTEGRATIONS**
+An Android movie companion built with Flutter, featuring a feature-based architecture and BLoC state management.
 
-`TMDB API` `JWT` `Cloudinary`
+`Flutter` · `Dart` · `BLoC` · `Dio`
+
+<a href="https://github.com/chaaanuwu/plotline-mobile">
+  <img src="https://img.shields.io/badge/VIEW_REPOSITORY-39FF88?style=flat-square&logo=github&logoColor=black" alt="View repository"/>
+</a>
 
 </div>
 
----
+<hr/>
+
+### `04 / GITHUB ANALYTICS`
 
 <div align="center">
 
-## WHAT'S NEXT?
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=chaaanuwu&show_icons=true&hide_border=true&bg_color=0D1117&title_color=39FF88&icon_color=39FF88&text_color=C9D1D9&rank_icon=github" alt="GitHub Stats"/>
 
-<br/>
-
-</div>
-
-**DEEPENING MY FOUNDATION**
-
-Next.js · TypeScript · Backend architecture · REST APIs · Database design · Flutter
-
-<br/>
-
-**AREAS TO EXPLORE**
-
-C# & ASP.NET Core · Python · RAG · Vector databases · AI applications · Workflow automation
-
-<div>
-
-> I'd rather understand a few technologies properly than collect dozens of names for a profile.
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chaaanuwu&layout=compact&hide_border=true&bg_color=0D1117&title_color=39FF88&text_color=C9D1D9" alt="Top Languages"/>
 
 </div>
 
----
+<hr/>
+
+### `05 / BEYOND THE TERMINAL`
 
 <div align="center">
-
-## BEYOND THE SCREEN
-
-<br/>
-
-<table>
-<tr>
-<td align="center" width="33%">
-
-### 🎞️
-
-**CINEMA**
-
-Films and storytelling.
-
-</td>
-<td align="center" width="33%">
-
-### ♟️
-
-**CHESS**
-
-One game at a time.
-
-</td>
-<td align="center" width="33%">
-
-### ✳️
-
-**DESIGN**
-
-Visual balance and thoughtful interfaces.
-
-</td>
-</tr>
-</table>
-
+ 
+<sub>*Proof that I occasionally touch grass (through a screen)*</sub>
+ 
+<a href="https://www.themoviedb.org/" title="Cinema">
+  <img src="https://img.shields.io/badge/▶-CINEMA.exe-101a15?style=for-the-badge&labelColor=101a15&color=101a15" height="42" />
+</a>
+&nbsp;
+<a href="https://www.chess.com/member/lanacoholic" title="Chess">
+  <img src="https://img.shields.io/badge/♟-CHESS.exe-101a15?style=for-the-badge&labelColor=101a15&color=101a15" height="42" />
+</a>
+&nbsp;
+<a href="https://www.figma.com/" title="Design">
+  <img src="https://img.shields.io/badge/✳-DESIGN.exe-101a15?style=for-the-badge&labelColor=101a15&color=101a15" height="42" />
+</a>
+ 
+<sub>*Cinema: research for PlotLine. Chess: losing in a more strategic way. Design: pushing pixels until they cooperate.*</sub>
+ 
 </div>
 
----
+<hr/>
+
+### `06 / CONTRIBUTION ACTIVITY`
 
 <div align="center">
-
-## THE CONTRIBUTION ARCADE
-
-<sub>Every contribution is another step in the process.</sub>
-
-<br/><br/>
-
+ 
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/chaaanuwu/chaaanuwu/output/pacman-contribution-graph-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/chaaanuwu/chaaanuwu/output/pacman-contribution-graph.svg"
-  />
-  <img
-    src="https://raw.githubusercontent.com/chaaanuwu/chaaanuwu/output/pacman-contribution-graph.svg"
-    width="100%"
-    alt="Pac-Man contribution animation"
-  />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chaaanuwu/chaaanuwu/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chaaanuwu/chaaanuwu/output/pacman-contribution-graph.svg">
+  <img src="https://raw.githubusercontent.com/chaaanuwu/chaaanuwu/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution animation" />
 </picture>
-
+ 
+<br/>
+ 
+```text
+$ sudo shutdown -h now
+> Saving progress...
+> Changes may or may not have been committed.
+> Thanks for stopping by. See you in the next session.
+```
+ 
+<img src="./assets/footer.svg" width="100%" alt="Terminal shutdown footer" />
+ 
 </div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:2563EB,55:142B50,100:080D1B&section=footer" width="100%" />
-
-### HAVE SOMETHING INTERESTING IN MIND?
-
-Let's connect.
-
-<a href="https://github.com/chaaanuwu">GITHUB</a>
-&nbsp; / &nbsp;
-<a href="https://linkedin.com/in/chaaanuwu">LINKEDIN</a>
-&nbsp; / &nbsp;
-<a href="mailto:gkchanuwa@gmail.com">EMAIL</a>
-
-<br/><br/>
-
-<strong>Still learning. Still building. Always iterating.</strong>
-
-</div>
+ 

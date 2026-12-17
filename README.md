@@ -15,32 +15,27 @@
 
 <br/><br/>
 
-<sub>BASED IN SRI LANKA &nbsp; / &nbsp; OPEN UNIVERSITY OF SRI LANKA</sub>
+<strong>BASED IN SRI LANKA &nbsp; / &nbsp; OPEN UNIVERSITY OF SRI LANKA</strong>
 
 </div>
 
 <br/>
 
-<table>
-<tr>
-<td width="60%" valign="top">
+<div align="center">
 
 ## Not just writing code.
 
-I'm a Software Engineering undergraduate interested in the process of turning ideas into complete, working products.
+</div>
+
+I'm a Software Engineering undergraduate interested in turning ideas into complete, working products.
 
 I enjoy working across the stack — building interfaces, connecting APIs, designing data models, and understanding the engineering decisions behind an application.
 
 My current focus is **full-stack development**, particularly the JavaScript and TypeScript ecosystem. I'm also exploring mobile development with Flutter.
 
-I believe good software comes from more than knowing a framework. It's about understanding the problem, making thoughtful decisions, and being willing to improve what you've built.
-
-</td>
-<td width="40%" valign="top">
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=45&text=CURRENT%20INTERESTS&fontSize=15&fontColor=BFDBFE&color=0B1730" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&text=CURRENT%20INTERESTS&fontSize=16&fontColor=BFDBFE&color=0B1730" width="100%" />
 
 <br/><br/>
 
@@ -68,17 +63,13 @@ AI · Automation
 
 </div>
 
-</td>
-</tr>
-</table>
-
 ---
 
 <div align="center">
 
 ## THE TOOLKIT
 
-<sub>Technologies I've worked with and continue to develop through projects.</sub>
+Technologies I've worked with and continue to develop through projects.
 
 <br/><br/>
 
@@ -108,10 +99,6 @@ AI · Automation
 
 ---
 
-<table>
-<tr>
-<td width="100%">
-
 <div align="center">
 
 <sub>SELECTED WORK &nbsp; / &nbsp; 001</sub>
@@ -124,13 +111,11 @@ AI · Automation
 
 </div>
 
-PlotLine is a platform built around movie discovery and social interaction.
+<div align="center">
 
-Discover films, write reviews, rate movies, maintain watchlists and viewing histories, follow other users, and build a profile around your taste in cinema.
+Discover films, write reviews, rate movies, manage watchlists and viewing histories, and build a profile around your taste in cinema.
 
-The project consists of two separate applications: a web application and a Flutter mobile application. Both are maintained in their own repositories.
-
-<br/>
+<br/><br/>
 
 **01 / WEB APPLICATION**
 
@@ -156,9 +141,7 @@ The project consists of two separate applications: a web application and a Flutt
 
 `TMDB API` `JWT` `Cloudinary`
 
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
@@ -166,38 +149,25 @@ The project consists of two separate applications: a web application and a Flutt
 
 ## WHAT'S NEXT?
 
+<br/>
+
 </div>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**DEEPENING MY FOUNDATION**
 
-### DEEPENING MY FOUNDATION
+Next.js · TypeScript · Backend architecture · REST APIs · Database design · Flutter
 
-- Next.js & TypeScript
-- Backend architecture
-- REST API development
-- Database design
-- Software engineering fundamentals
-- Flutter & Dart
+<br/>
 
-</td>
-<td width="50%" valign="top">
+**AREAS TO EXPLORE**
 
-### AREAS TO EXPLORE
+C# & ASP.NET Core · Python · RAG · Vector databases · AI applications · Workflow automation
 
-- C# & ASP.NET Core
-- Python for AI development
-- Retrieval-Augmented Generation
-- Vector databases
-- AI-powered applications
-- Workflow automation
-
-</td>
-</tr>
-</table>
+<div>
 
 > I'd rather understand a few technologies properly than collect dozens of names for a profile.
+
+</div>
 
 ---
 
@@ -205,33 +175,35 @@ The project consists of two separate applications: a web application and a Flutt
 
 ## BEYOND THE SCREEN
 
+<br/>
+
 <table>
 <tr>
-<td width="33%" align="center">
+<td align="center" width="33%">
 
 ### 🎞️
 
 **CINEMA**
 
-Stories, characters, and films that stay with you.
+Films and storytelling.
 
 </td>
-<td width="33%" align="center">
+<td align="center" width="33%">
 
 ### ♟️
 
 **CHESS**
 
-Learning to calculate better, one game at a time.
+One game at a time.
 
 </td>
-<td width="33%" align="center">
+<td align="center" width="33%">
 
 ### ✳️
 
 **DESIGN**
 
-Typography, visual balance, and thoughtful interfaces.
+Visual balance and thoughtful interfaces.
 
 </td>
 </tr>
@@ -285,6 +257,6 @@ Let's connect.
 
 <br/><br/>
 
-<sub>Still learning. Still building. Always iterating.</sub>
+<strong>Still learning. Still building. Always iterating.</strong>
 
 </div>

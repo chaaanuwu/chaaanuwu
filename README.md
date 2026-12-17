@@ -1,153 +1,290 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A5F,100:2563EB&height=220&section=header&text=Chanuka%20Senevirathne&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20Undergraduate%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:080D1B,45:142B50,100:2563EB&text=Chanuka%20Senevirathne&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=SOFTWARE%20ENGINEERING%20%20%E2%80%A2%20%20FULL-STACK%20DEVELOPMENT&descSize=14&descColor=B9CBE8&descAlignY=62&animation=fadeIn" width="100%" alt="Chanuka Senevirathne" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+full-stack+applications;Turning+ideas+into+real+products;Learning+%26+shipping+continuously;Always+building+something+new+%F0%9F%9A%80" />
+<br/>
 
-<br />
+<a href="https://github.com/chaaanuwu"><img src="https://img.shields.io/badge/GITHUB-111827?style=flat-square&logo=github&logoColor=white" /></a>
+&nbsp;
+<a href="https://linkedin.com/in/chaaanuwu"><img src="https://img.shields.io/badge/LINKEDIN-111827?style=flat-square&logo=linkedin&logoColor=60A5FA" /></a>
+&nbsp;
+<a href="https://chanukasenevirathne.me"><img src="https://img.shields.io/badge/PORTFOLIO-111827?style=flat-square&logo=vercel&logoColor=white" /></a>
+&nbsp;
+<a href="mailto:gkchanuwa@gmail.com"><img src="https://img.shields.io/badge/CONTACT-111827?style=flat-square&logo=gmail&logoColor=FCA5A5" /></a>
 
-<p>
-  <a href="https://github.com/chaaanuwu">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/chanuka-senevirathne-623606643">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:gkchanuwa@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+<br/><br/>
+
+<sub>BASED IN SRI LANKA &nbsp; / &nbsp; OPEN UNIVERSITY OF SRI LANKA</sub>
+
+</div>
+
+<br/>
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+## Not just writing code.
+
+I'm a Software Engineering undergraduate interested in the process of turning ideas into complete, working products.
+
+I enjoy working across the stack — building interfaces, connecting APIs, designing data models, and understanding the engineering decisions behind an application.
+
+My current focus is **full-stack development**, particularly the JavaScript and TypeScript ecosystem. I'm also exploring mobile development with Flutter.
+
+I believe good software comes from more than knowing a framework. It's about understanding the problem, making thoughtful decisions, and being willing to improve what you've built.
+
+</td>
+<td width="40%" valign="top">
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&text=CURRENT%20INTERESTS&fontSize=15&fontColor=BFDBFE&color=0B1730" width="100%" />
+
+<br/><br/>
+
+**01 — WEB**
+
+JavaScript · React · Next.js · TypeScript
+
+<br/>
+
+**02 — BACKEND**
+
+APIs · Architecture
+
+<br/>
+
+**03 — MOBILE**
+
+Flutter · Dart
+
+<br/>
+
+**04 — EXPLORING**
+
+AI · Automation
+
+</div>
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## THE TOOLKIT
+
+<sub>Technologies I've worked with and continue to develop through projects.</sub>
+
+<br/><br/>
+
+**01 / LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=js,ts,dart,html,css" />
+
+<br/><br/>
+
+**02 / FRONTEND & MOBILE**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,flutter" />
+
+<br/><br/>
+
+**03 / BACKEND & DATABASES**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,firebase" />
+
+<br/><br/>
+
+**04 / TOOLS**
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,figma,vercel" />
 
 </div>
 
 ---
 
-## `> whoami`
-
-I'm a **Software Engineering undergraduate from Sri Lanka** who enjoys building things for the web and figuring out how everything works behind the UI.
-
-My main focus is **full-stack development** — creating clean interfaces, designing APIs, working with databases, and connecting everything into applications that actually feel like products.
-
-Currently, I'm focusing on **Next.js, TypeScript, backend development, and modern full-stack architecture**, while exploring mobile development with Flutter.
-
-```text
-Frontend        →  React · Next.js · TypeScript · Tailwind CSS
-Backend         →  Node.js · Express · REST APIs
-Databases       →  MongoDB · PostgreSQL · MySQL · Prisma
-Mobile          →  Flutter · Dart
-Tools           →  Git · GitHub · Postman · Figma
-Cloud           →  Vercel · Firebase · Cloudinary
-```
-
----
-
-## `> featured project`
+<table>
+<tr>
+<td width="100%">
 
 <div align="center">
 
-### 🎬 PlotLine
+<sub>SELECTED WORK &nbsp; / &nbsp; 001</sub>
 
-**Movie Discovery & Social Review Platform**
+# 🎬 PLOTLINE
+
+### Movies are better when they're shared.
+
+*A movie discovery and social review platform.*
 
 </div>
 
-A full-stack platform built around movie discovery and social interaction.
+PlotLine is a platform built around movie discovery and social interaction.
 
-Users can discover movies, write reviews, rate films, manage watchlists and viewing history, follow other users, and build their own profiles.
+Discover films, write reviews, rate movies, maintain watchlists and viewing histories, follow other users, and build a profile around your taste in cinema.
 
-<div align="center">
+The project consists of two separate applications: a web application and a Flutter mobile application. Both are maintained in their own repositories.
 
-`React` · `Vite` · `Express` · `MongoDB` · `Tailwind CSS` · `TMDB API` · `JWT` · `Cloudinary`
+<br/>
 
-<br />
+**01 / WEB APPLICATION**
+
+`React` `Vite` `Tailwind CSS` `Node.js` `Express` `MongoDB`
 
 <a href="https://github.com/chaaanuwu/plotline">
-<img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VIEW%20WEB%20REPOSITORY-2563EB?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-</div>
+<br/><br/>
 
----
+**02 / MOBILE APPLICATION**
 
-## `> tech`
+`Flutter` `Dart` `BLoC` `Dio`
 
-<div align="center">
+<a href="https://github.com/chaaanuwu/plotline-mobile">
+<img src="https://img.shields.io/badge/VIEW%20MOBILE%20REPOSITORY-6366F1?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-<img src="https://skillicons.dev/icons?i=js,ts,dart,html,css,react,nextjs,nodejs,express,flutter,mongodb,postgres,mysql,prisma,firebase,git,github,postman,figma,tailwind,bootstrap&perline=7" />
+<br/><br/>
 
-</div>
+**SHARED INTEGRATIONS**
 
----
+`TMDB API` `JWT` `Cloudinary`
 
-## `> currently_learning`
-
-<div align="center">
-
-|           Focus          |    Status    |
-| :----------------------: | :----------: |
-| **Next.js + TypeScript** |  🟢 Building |
-| **Backend Architecture** | 🟢 Improving |
-|    **Database Design**   | 🟢 Improving |
-|    **Flutter + Dart**    | 🟡 Exploring |
-|     **System Design**    |  🟡 Learning |
-
-</div>
-
-> I don't like collecting technologies just to put them on a profile.
->
-> **The goal is to understand the tools well enough to build useful things with them.**
-
----
-
-## `> contribution_activity`
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=chaaanuwu&bg_color=00000000&color=38BDF8&line=2563EB&point=38BDF8&area=true&hide_border=true" width="100%" />
-
-</div>
-
----
-
-## `> contribution_snake`
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/chaaanuwu/chaaanuwu/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
-
-</div>
-
----
-
-## `> beyond_the_code`
-
-<div align="center">
-
-🎓 **Software Engineering**
-🧩 **Full-Stack Development**
-🎨 **UI / UX & Visual Design**
-🔌 **APIs & Databases**
-📱 **Exploring Flutter**
-🚀 **Building & Experimenting**
-
-</div>
+</td>
+</tr>
+</table>
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:1E3A5F,100:0F172A&height=120&section=footer&animation=fadeIn" width="100%" />
+## WHAT'S NEXT?
 
-### Let's build something.
+</div>
 
-<p>
-  <a href="https://github.com/chaaanuwu">GitHub</a>
-  ·
-  <a href="https://linkedin.com/in/chanuka-senevirathne-623606643">LinkedIn</a>
-  ·
-  <a href="mailto:gkchanuwa@gmail.com">Email</a>
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<sub>Building, breaking, learning, rebuilding.</sub>
+### DEEPENING MY FOUNDATION
+
+- Next.js & TypeScript
+- Backend architecture
+- REST API development
+- Database design
+- Software engineering fundamentals
+- Flutter & Dart
+
+</td>
+<td width="50%" valign="top">
+
+### AREAS TO EXPLORE
+
+- C# & ASP.NET Core
+- Python for AI development
+- Retrieval-Augmented Generation
+- Vector databases
+- AI-powered applications
+- Workflow automation
+
+</td>
+</tr>
+</table>
+
+> I'd rather understand a few technologies properly than collect dozens of names for a profile.
+
+---
+
+<div align="center">
+
+## BEYOND THE SCREEN
+
+<table>
+<tr>
+<td width="33%" align="center">
+
+### 🎞️
+
+**CINEMA**
+
+Stories, characters, and films that stay with you.
+
+</td>
+<td width="33%" align="center">
+
+### ♟️
+
+**CHESS**
+
+Learning to calculate better, one game at a time.
+
+</td>
+<td width="33%" align="center">
+
+### ✳️
+
+**DESIGN**
+
+Typography, visual balance, and thoughtful interfaces.
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<div align="center">
+
+## THE CONTRIBUTION ARCADE
+
+<sub>Every contribution is another step in the process.</sub>
+
+<br/><br/>
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/chaaanuwu/chaaanuwu/output/pacman-contribution-graph-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/chaaanuwu/chaaanuwu/output/pacman-contribution-graph.svg"
+  />
+  <img
+    src="https://raw.githubusercontent.com/chaaanuwu/chaaanuwu/output/pacman-contribution-graph.svg"
+    width="100%"
+    alt="Pac-Man contribution animation"
+  />
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:2563EB,55:142B50,100:080D1B&section=footer" width="100%" />
+
+### HAVE SOMETHING INTERESTING IN MIND?
+
+Let's connect.
+
+<a href="https://github.com/chaaanuwu">GITHUB</a>
+&nbsp; / &nbsp;
+<a href="https://linkedin.com/in/chaaanuwu">LINKEDIN</a>
+&nbsp; / &nbsp;
+<a href="mailto:gkchanuwa@gmail.com">EMAIL</a>
+
+<br/><br/>
+
+<sub>Still learning. Still building. Always iterating.</sub>
 
 </div>
